@@ -35,21 +35,43 @@ section{padding:60px 0}h2{font-size:clamp(26px,4vw,36px);margin:0 0 8px;color:va
 table{border-collapse:collapse;width:100%}td{padding:6px 0;border-bottom:1px solid #eee}td:last-child{text-align:right;color:var(--mut)}
 .map{border-radius:16px;min-height:200px;background:repeating-linear-gradient(45deg,#e8efe3 0 14px,#dfe9d9 14px 28px);display:grid;place-items:center;text-align:center;padding:20px}
 footer{background:#123d27;color:#cfe4d6;padding:30px 0;font-size:14px}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:700px){.gal{grid-template-columns:repeat(3,1fr);gap:12px}}
+.gal figure{margin:0;border-radius:14px;overflow:hidden;background:var(--sand);aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.gal figure:hover img{transform:scale(1.04)}
+.note{font-size:13px;color:var(--mut);margin:14px 0 0}.note b{color:var(--ink)}
+.quote{background:linear-gradient(180deg,#f3f8ee,#fff)}
+.qwrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+form{background:#fff;border-radius:18px;padding:22px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+label{display:block;font-weight:600;font-size:14px;margin:0 0 14px}
+input,select,textarea{display:block;width:100%;margin-top:5px;padding:12px;border:1.5px solid #d5ddd6;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g2);box-shadow:0 0 0 3px rgba(47,125,79,.18)}
+textarea{min-height:90px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}.acts .btn{cursor:pointer;font-family:inherit}
+.btn.l{background:#fff;border-color:var(--g);color:var(--g)}
+.fine{font-size:13px;color:var(--mut);margin:12px 0 0}
+.callbox{background:var(--g);color:#fff;border-radius:18px;padding:26px}.callbox h3{margin:0 0 6px;font-size:22px}.callbox p{margin:0 0 16px;color:#d9eadf}
+.callbox .big{display:block;text-align:center;font-size:22px;padding:16px}
+.callbox ul{margin:18px 0 0;padding-left:20px;color:#d9eadf;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;list-style:none}
+.chips li{background:var(--sand);padding:8px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.area{display:grid;grid-template-columns:1fr 1.3fr;gap:28px;align-items:center}
+.mapf{width:100%;height:340px;border:0;border-radius:16px;background:#e8efe3}
 .mbar{display:none}
 @media(max-width:640px){nav{display:none}.hero{padding:48px 0 56px}section{padding:44px 0}
 .mbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:9;background:#fff;border-top:1px solid #ddd;padding:10px;gap:10px}
 .mbar a{flex:1;text-align:center;padding:12px;border-radius:12px;font-weight:700;text-decoration:none}
-.mbar .c{background:var(--g);color:#fff}.mbar .m{background:var(--lime);color:#143a24}body{padding-bottom:70px}}
+.qwrap,.area{grid-template-columns:1fr}.row{grid-template-columns:1fr}.mapf{height:260px}.mbar .c{background:var(--g);color:#fff}.mbar .m{background:var(--lime);color:#143a24}body{padding-bottom:70px}}
 </style></head><body>
 <div class="banner">Sample design concept, not the live website. Made as a free preview for Flamenco Landscaping LLC.</div>
 <header><div class="wrap"><a class="logo" href="#"><i></i>Flamenco Landscaping</a>
-<nav><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#visit">Hours &amp; Location</a></nav>
+<nav><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#quote">Free quote</a></nav>
 <a class="btn d" href="tel:+14252238386" style="padding:9px 16px;font-size:15px;white-space:nowrap">Call</a></div></header>
 <main>
 <div class="hero"><div class="wrap">
 <h1>Landscaping &amp; hardscaping done right, on your schedule.</h1>
 <p>Patios, retaining walls, fences, yard cleanups and more for homes in Mountlake Terrace, Edmonds, Lynnwood and the surrounding area.</p>
-<div class="cta"><a class="btn p" href="tel:+14252238386">Call for a free estimate</a><a class="btn o" href="https://www.google.com/maps/dir/?api=1&amp;destination=5209+230th+St+SW,+Mountlake+Terrace,+WA+98043" target="_blank" rel="noopener">Get directions</a></div>
+<div class="cta"><a class="btn p" href="tel:+14252238386">Call for a free estimate</a><a class="btn o" href="#quote">Request a free quote</a></div>
 <div class="badges"><span>Licensed</span><span>Bonded</span><span>Insured</span><span>5.0 on 51 Google reviews</span></div>
 </div></div>
 
@@ -65,6 +87,19 @@ footer{background:#123d27;color:#cfe4d6;padding:30px 0;font-size:14px}
 <div class="card"><div class="ic">M</div><h3>Ongoing maintenance</h3><p>Mowing, edging, weeding and regular yard care.</p></div>
 </div></div></section>
 
+
+<section id="gallery"><div class="wrap"><h2>Landscaping ideas</h2><p class="sub">The kind of work we do: patios, walls, rock gardens, fences and more.</p>
+<div class="gal">
+<figure><img src="img/patio-flagstone.jpg" alt="Flagstone walkway through a backyard garden" width="800" height="600" loading="lazy" decoding="async"></figure>
+<figure><img src="img/stone-walls-beds.jpg" alt="Stone retaining walls and garden beds" width="800" height="600" loading="lazy" decoding="async"></figure>
+<figure><img src="img/path-and-wall.jpg" alt="Garden path beside a stone retaining wall" width="800" height="600" loading="lazy" decoding="async"></figure>
+<figure><img src="img/stone-wall-lawn.jpg" alt="Stone retaining wall along a lawn and path" width="800" height="600" loading="lazy" decoding="async"></figure>
+<figure><img src="img/rock-garden-1.jpg" alt="Rock garden with evergreens on a slope" width="800" height="600" loading="lazy" decoding="async"></figure>
+<figure><img src="img/fence-gate.jpg" alt="Wooden garden fence and gate" width="800" height="600" loading="lazy" decoding="async"></figure>
+</div>
+<p class="note"><b>Sample photos, your project photos go here.</b> These are free-license stock photos, not Flamenco Landscaping's work. Credits: Wikimedia Commons contributors Wiki.cullin (CC0), Landscaping Nanaimo, Dave.Dunford, Agnes Monkelbaan, Acabashi (CC BY-SA 4.0), Larry D. Moore (CC BY 4.0).</p>
+</div></section>
+
 <section id="reviews" class="rev"><div class="wrap"><h2>Neighbors say it best</h2>
 <div class="score"><b>5.0</b><div><div class="stars">★★★★★</div><div>51 Google reviews</div></div></div>
 <div class="grid">
@@ -74,15 +109,40 @@ footer{background:#123d27;color:#cfe4d6;padding:30px 0;font-size:14px}
 <div class="q"><div class="stars">★★★★★</div><p>“Would recommend them to anyone looking for a friendly, respectful, and hard working landscaping company.”</p><small>Daniel Marino, Google review</small></div>
 </div></div></section>
 
-<section id="visit"><div class="wrap"><h2>Visit or call us</h2><p class="sub">Free estimates. Call us and we'll get you on the schedule.</p>
-<div class="info">
-<div><h3>Hours</h3><table>
-<tr><td>Monday – Friday</td><td>9:00 AM – 5:30 PM</td></tr><tr><td>Saturday</td><td>9:30 AM – 5:30 PM</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table></div>
-<div><h3>Contact</h3><p>5209 230th St SW<br>Mountlake Terrace, WA 98043</p><p><a href="tel:+14252238386"><b>(425) 223-8386</b></a></p>
-<p><a class="btn d" href="tel:+14252238386">Call now</a> <a class="btn p" href="https://www.google.com/maps/dir/?api=1&amp;destination=5209+230th+St+SW,+Mountlake+Terrace,+WA+98043" target="_blank" rel="noopener">Directions</a></p></div>
-<div class="map"><div><b>5209 230th St SW</b><br>Mountlake Terrace, WA<br><br><a class="btn d" href="https://www.google.com/maps/search/?api=1&amp;query=5209+230th+St+SW,+Mountlake+Terrace,+WA+98043" target="_blank" rel="noopener">Open in Google Maps</a></div></div>
+<section id="quote" class="quote"><div class="wrap"><h2>Get a free quote</h2><p class="sub">Tell us about your yard. Your request opens as a text message to Franco, so you can add photos before you send.</p>
+<div class="qwrap">
+<form id="qf" novalidate>
+<div class="row"><label>Your name<input name="name" autocomplete="name" required placeholder="Jane Smith"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel" required placeholder="(425) 555-0123"></label></div>
+<label>Property address<input name="address" autocomplete="street-address" placeholder="Street, city"></label>
+<label>Service needed<select name="service"><option>Pavers &amp; patios</option><option>Retaining walls</option><option>Fences &amp; decks</option><option>Drainage</option><option>Yard cleanup</option><option>Trimming &amp; pruning</option><option>Rock garden</option><option>Ongoing maintenance</option><option>Something else</option></select></label>
+<label>Message<textarea name="message" placeholder="Tell us about the project, size of the yard, timing..."></textarea></label>
+<div class="acts"><button class="btn d" type="submit">Text my request</button><button class="btn l" type="button" id="em">Email instead</button></div>
+<p class="fine" id="msg" role="status">Tapping "Text my request" opens your messaging app with the details filled in. Nothing is stored on this site.</p>
+</form>
+<div class="callbox"><h3>Prefer to talk?</h3><p>Call and we'll get you on the schedule. Free estimates.</p>
+<a class="btn p big" href="tel:+14252238386">Call (425) 223-8386</a>
+<ul><li>Licensed, bonded and insured</li><li>5.0 rating from 51 Google reviews</li><li>Mon–Sat, see hours below</li></ul></div>
 </div></div></section>
+
+<section id="area"><div class="wrap"><h2>Service area</h2><p class="sub">Serving the Mountlake Terrace and Edmonds area and nearby neighborhoods.</p>
+<div class="area"><div><ul class="chips"><li>Mountlake Terrace</li><li>Edmonds</li><li>Lynnwood</li><li>Shoreline</li><li>Brier</li><li>Mill Creek</li><li>Bothell</li></ul>
+<p class="note">Service area list will be confirmed with the owner. Not on the list? Call and ask.</p>
+<h3 style="margin:26px 0 6px">Hours</h3><table><tr><td>Monday – Friday</td><td>9:00 AM – 5:30 PM</td></tr><tr><td>Saturday</td><td>9:30 AM – 5:30 PM</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table>
+<p class="note">Hours to be confirmed with the owner.</p></div>
+<iframe class="mapf" title="Map of the Mountlake Terrace and Edmonds service area" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Mountlake+Terrace,+WA&amp;z=11&amp;output=embed"></iframe></div>
+</div></section>
 </main>
-<footer><div class="wrap">© Flamenco Landscaping LLC. Sample concept designed by Muhamed Dibba, a local web designer. Reviews quoted from public Google review listings; services from public business listings. Hours and address should be confirmed by the owner.</div></footer>
-<div class="mbar"><a class="c" href="tel:+14252238386">Call</a><a class="m" href="https://www.google.com/maps/dir/?api=1&amp;destination=5209+230th+St+SW,+Mountlake+Terrace,+WA+98043">Directions</a></div>
+<footer><div class="wrap">© Flamenco Landscaping LLC. Sample concept designed by Muhamed Dibba, a local web designer. Reviews quoted from public Google review listings; services from public business listings. Hours, address and service area should be confirmed by the owner.</div></footer>
+<div class="mbar"><a class="c" href="tel:+14252238386">Call</a><a class="m" href="#quote">Free quote</a></div>
+<script>
+(function(){
+var PHONE="+14252238386",EMAIL="",f=document.getElementById("qf"),m=document.getElementById("msg");
+function body(){var d=new FormData(f),g=function(k){return(d.get(k)||"").toString().trim()};
+return "Quote request from the Flamenco Landscaping website\nName: "+g("name")+"\nPhone: "+g("phone")+"\nAddress: "+g("address")+"\nService: "+g("service")+"\nMessage: "+g("message")}
+function ok(){var n=f.elements["name"],p=f.elements["phone"];if(!n.value.trim()||!p.value.trim()){m.textContent="Please add your name and phone number so we can reach you.";(n.value.trim()?p:n).focus();return false}return true}
+f.addEventListener("submit",function(e){e.preventDefault();if(!ok())return;m.textContent="Opening your messaging app. If nothing opens, call (425) 223-8386 or use Email instead.";location.href="sms:"+PHONE+"?&body="+encodeURIComponent(body())});
+document.getElementById("em").addEventListener("click",function(){if(!ok())return;location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Quote request: "+f.elements["service"].value)+"&body="+encodeURIComponent(body())});
+})();
+</script>
 </body></html>
