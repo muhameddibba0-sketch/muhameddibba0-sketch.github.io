@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Green Papaya | Vietnamese Restaurant in Shoreline, WA</title>
+<meta name="description" content="Green Papaya, Vietnamese restaurant on Ballinger Way in Shoreline, WA. Phở, bánh mì, fresh spring rolls and more. Sample website design.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f4e6;--green:#264d2f;--leaf:#4f8a3a;--lime:#b9d63a;--pap:#f2994a;--ink:#1f2a20;--mist:#e9efd5}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.6 'Figtree',system-ui,sans-serif;background:var(--cream);color:var(--ink);padding-bottom:68px;overflow-x:hidden}
+.ser{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.ban{background:var(--green);color:var(--mist);font-size:12.5px;font-weight:500;text-align:center;padding:6px 10px}
+header{position:sticky;top:0;z-index:20;background:rgba(248,244,230,.94);backdrop-filter:blur(8px);transition:box-shadow .2s}
+header.s{box-shadow:0 2px 14px rgba(38,77,47,.18)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-size:21px;color:var(--green)}
+.logo svg{width:26px;height:26px}
+header nav{display:none;gap:24px;font-weight:500;font-size:15px}
+header nav a{text-decoration:none}
+header .tel{display:none}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:14px;font-weight:700;text-decoration:none;border:2px solid var(--green)}
+.btn svg{width:19px;height:19px}
+.btn.p{background:var(--green);color:var(--cream)}
+.btn.g{color:var(--green)}
+.hero{padding:30px 0 20px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-90px;top:-70px;width:280px;height:280px;border-radius:60% 40% 55% 45%;background:var(--mist)}
+.hero .wrap{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf)}
+.eyebrow:before{content:"";width:26px;height:2px;background:var(--lime)}
+h1{font-size:clamp(46px,14vw,92px);line-height:.95;color:var(--green);margin:12px 0 14px}
+h1 em{font-style:italic;font-weight:500;color:var(--leaf)}
+.lead{font-size:18px;max-width:28em;color:#34493a}
+.rate{margin-top:16px;font-weight:500;color:#34493a}.rate b{font-family:Fraunces,serif;font-size:22px;color:var(--green)}.rate i{color:var(--pap);font-style:normal}
+.arch{position:relative;margin-top:26px}
+.arch img{display:block;width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:200px 200px 26px 26px}
+.chip{position:absolute;left:14px;bottom:18px;background:var(--cream);border-radius:16px;padding:10px 16px;box-shadow:0 8px 22px rgba(38,77,47,.28);line-height:1.2}
+.chip b{font-family:'Fraunces',serif;font-size:30px;color:var(--green)}
+.chip span{display:block;font-size:12.5px;font-weight:500;color:#456}
+.chip i{color:var(--pap);font-style:normal}
+section{padding:48px 0}
+h2{font-size:clamp(30px,8vw,44px);line-height:1.05;color:var(--green);margin-bottom:6px}
+h2 em{font-style:italic;font-weight:500;color:var(--leaf)}
+.sub{color:#51655a;margin-bottom:24px}
+.board{display:grid;gap:14px}
+.cat{background:#fff;border-radius:22px;padding:20px 20px 12px;border:1px solid #dfe6c8}
+.cat h3{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:23px;color:var(--green);margin-bottom:6px;padding-bottom:10px;border-bottom:2px solid var(--lime)}
+.cat h3 span{font:500 13px 'Figtree';color:var(--leaf);letter-spacing:.04em}
+.cat li{list-style:none;padding:9px 0;border-bottom:1px solid #eef1de}
+.cat li:last-child{border:0}
+.cat li small{display:block;color:#6a7d6d;font-size:13.5px;font-style:italic}
+.cat ul{padding:0}
+.note{font-size:13.5px;color:#51655a;margin-top:16px}
+.about{background:var(--green);color:var(--mist)}
+.about h2{color:var(--cream)}.about h2 em{color:var(--lime)}
+.about p{max-width:38em;margin-bottom:12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pills span{border:1.5px solid var(--lime);color:var(--lime);border-radius:999px;padding:5px 15px;font-weight:500}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;margin:0 -20px;-webkit-overflow-scrolling:touch}
+.rail figure{flex:0 0 72%;scroll-snap-align:center;position:relative}
+.rail img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:24px}
+.rail figure:nth-child(even) img{border-radius:24px 24px 120px 24px}
+.rail figure:nth-child(odd) img{border-radius:120px 24px 24px 24px}
+.rail figcaption{font-size:12px;color:#51655a;margin:6px 4px 0}
+.visit{background:var(--mist)}
+.vg{display:grid;gap:22px}
+.vg p{margin-bottom:10px}
+.vg a.t{font:700 28px 'Fraunces',serif;color:var(--green);text-decoration:none}
+.map iframe{width:100%;height:300px;border:0;border-radius:22px;display:block}
+footer{background:var(--green);color:#cfe0cc;padding:28px 0 34px;font-size:14px;text-align:center}
+.demo{margin-top:12px;font-size:12.5px;opacity:.85}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:8px;padding:8px 10px;background:var(--cream);box-shadow:0 -4px 16px rgba(38,77,47,.22)}
+.mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 8px;border-radius:14px;font-weight:700;text-decoration:none;border:2px solid var(--green);color:var(--green)}
+.mbar a.c{background:var(--green);color:var(--cream)}
+.mbar svg{width:20px;height:20px}
+@media(min-width:760px){
+header nav{display:flex}header .tel{display:inline-flex;padding:8px 16px}
+body{padding-bottom:0}.mbar{display:none}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:30px}
+.arch{margin:0}
+.board{grid-template-columns:1fr 1fr}
+.rail{display:grid;grid-template-columns:repeat(5,1fr);overflow:visible;margin:0;padding:0}
+.rail figure{flex:none}
+.vg{grid-template-columns:1fr 1.3fr;align-items:center}
+}
+</style></head><body>
+<div class="ban">Free sample website design for Green Papaya</div>
+<header><div class="wrap"><a class="logo ser" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27C5 12 14 4 28 4c0 14-8 23-23 23z" fill="#7cae3c"/><path d="M5 27C11 18 17 12 24 8" stroke="#f8f4e6" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Green Papaya</a><nav><a href="#menu">Menu</a><a href="#photos">Photos</a><a href="#visit">Visit</a></nav><a class="btn p tel" href="tel:+12063615144"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(206) 361-5144</a></div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div><span class="eyebrow">Vietnamese kitchen &middot; Shoreline</span>
+<h1 class="ser">Green <em>Papaya</em></h1>
+<p class="lead">Phở, bánh mì, fresh spring rolls and more, on Ballinger Way in Shoreline.</p>
+<p class="rate"><b>4.2 <i>&#9733;</i></b> from 230 Google reviews</p>
+<div class="btns"><a class="btn p" href="tel:+12063615144"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (206) 361-5144</a><a class="btn g" href="https://ordertogo.com/greenpapaya" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14l-1 13H6zM9 7a3 3 0 0 1 6 0"/></svg>Order online</a></div></div>
+<div class="arch"><img src="img/hero.jpg" alt="Sample photo: bowl of phở with herbs and chopsticks"><div class="chip"><b>4.2 <i>&#9733;</i></b><span>from 230 Google reviews</span></div></div>
+</div></div>
+
+<section id="menu"><div class="wrap">
+<h2 class="ser">From the <em>menu</em></h2><p class="sub">A look at dishes listed on public ordering sites.</p>
+<div class="board">
+<div class="cat"><h3 class="ser">Phở <span>Noodle soup</span></h3><ul><li>House Special<small>Phở Đặc Biệt</small></li><li>Classic Phở<small>choice of 1 or 2 meats</small></li><li>Chicken Phở<small>Phở Gà</small></li><li>Tofu &amp; Vegetables<small>Phở Đậu Hũ Chay</small></li></ul></div>
+<div class="cat"><h3 class="ser">Bánh Mì <span>Vietnamese sandwiches</span></h3><ul><li>Grilled Pork<small>Bánh Mì Thịt Nướng</small></li><li>Grilled Beef<small>Bánh Mì Bò Nướng</small></li></ul></div>
+<div class="cat"><h3 class="ser">Gỏi Cuốn <span>Fresh spring rolls</span></h3><ul><li>Shrimp &amp; Pork<small>lettuce and vermicelli in rice paper, with peanut sauce</small></li><li>Shrimp</li></ul></div>
+<div class="cat"><h3 class="ser">Khai Vị <span>Appetizers</span></h3><ul><li>Crispy Egg Rolls<small>Chả Giò</small></li><li>Veggie Crispy Egg Rolls<small>Chả Giò Chay</small></li><li>Fried Wontons</li><li>Papaya Salad<small>Gỏi Đu Đủ, with tofu, chicken, beef or shrimp</small></li></ul></div>
+<div class="cat"><h3 class="ser">Drinks <span>Giải Khát</span></h3><ul><li>Thai Iced Tea<small>Trà Thái Lạnh</small></li><li>Fresh Lime Soda<small>Soda Chanh</small></li></ul></div>
+<div class="cat"><h3 class="ser">Also on the menu</h3><ul><li>Bún<small>rice vermicelli</small></li><li>Dĩa Cơm<small>rice plates</small></li></ul></div>
+</div>
+<p class="note">Call or order online for the full current menu and prices.</p>
+</div></section>
+
+<section class="about"><div class="wrap">
+<h2 class="ser">Fresh, <em>herbal</em>, made for sharing</h2>
+<p>Green Papaya is a Vietnamese restaurant at 20216 Ballinger Way NE in Shoreline, rated <strong>4.2 from 230 Google reviews</strong>. Come in, call ahead, or order online.</p>
+<div class="pills"><span>Phở</span><span>Bánh mì</span><span>Gỏi cuốn</span><span>Bún</span></div>
+</div></section>
+
+<section id="photos"><div class="wrap">
+<h2 class="ser">A taste of <em>Vietnam</em></h2><p class="sub">Sample photos shown here. Yours would go in their place.</p>
+<div class="rail">
+<figure><img src="img/g1.jpg" alt="Sample photo: green papaya salad" loading="lazy"><figcaption>Sample photo</figcaption></figure>
+<figure><img src="img/g2.jpg" alt="Sample photo: bánh mì sandwich" loading="lazy"><figcaption>Sample photo</figcaption></figure>
+<figure><img src="img/g3.jpg" alt="Sample photo: fresh spring rolls" loading="lazy"><figcaption>Sample photo</figcaption></figure>
+<figure><img src="img/g4.jpg" alt="Sample photo: bowl of phở" loading="lazy"><figcaption>Sample photo</figcaption></figure>
+<figure><img src="img/g5.jpg" alt="Sample photo: spring rolls with dipping sauce" loading="lazy"><figcaption>Sample photo</figcaption></figure>
+</div></div></section>
+
+<section id="visit" class="visit"><div class="wrap vg">
+<div><h2 class="ser">Come <em>visit</em></h2>
+<p>20216 Ballinger Way NE<br>Shoreline, WA 98155</p>
+<p><a class="t" href="tel:+12063615144">(206) 361-5144</a></p>
+<p>Call for today's hours.</p>
+<div class="btns" style="margin-top:14px"><a class="btn p" href="https://www.google.com/maps/dir/?api=1&destination=20216+Ballinger+Way+NE%2C+Shoreline%2C+WA+98155" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Directions</a><a class="btn g" href="https://ordertogo.com/greenpapaya" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14l-1 13H6zM9 7a3 3 0 0 1 6 0"/></svg>Order online</a></div></div>
+<div class="map"><iframe title="Map to Green Papaya" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=20216+Ballinger+Way+NE,+Shoreline,+WA+98155&amp;output=embed"></iframe></div>
+</div></section>
+</main>
+<footer><div class="wrap"><strong class="ser" style="font-size:20px;color:var(--lime)">Green Papaya</strong><br>20216 Ballinger Way NE, Shoreline, WA 98155 &middot; <a href="tel:+12063615144">(206) 361-5144</a>
+<div class="demo">Sample website design. Photos are stock images and will be replaced with your own.</div></div></footer>
+<div class="mbar"><a class="c" href="tel:+12063615144"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a><a href="https://www.google.com/maps/dir/?api=1&destination=20216+Ballinger+Way+NE%2C+Shoreline%2C+WA+98155" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Directions</a><a href="https://ordertogo.com/greenpapaya" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14l-1 13H6zM9 7a3 3 0 0 1 6 0"/></svg>Order</a></div>
+<script>
+(function(){var h=document.querySelector("header");function f(){h.classList.toggle("s",window.scrollY>10)}window.addEventListener("scroll",f,{passive:true});f()})();
+</script>
+</body></html>
